@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DC1-FourWiseHoleCase",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5dbf88ceabeabbacba1a6d2b7172ffa86d84d5eb23d2d32bd74aba28dabd87d0",
+      "source": {
+        "revision": "2e20580b46cd1e7e5a4adaaa0ac260d8888bde66",
+        "path": "README.md",
+        "sha256": "aa6dbc81ccbde72d1e23e5e37921a1f631cbc01e5a97283eaabf91dd0088440b",
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 2, Proposition 2.3, pages 2 and 3",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "A covering four-wise union downset with a three-point hole has minimum degree at most $2^n/32$, with equality exactly for a Brace–Daykin family on five points.",
+          "title": "The three-point hole case of the four-wise degree bound",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "含三点空穴的覆盖四重并集下闭族，其最小度至多为 $2^n/32$，等号只在且恰在五点 Brace–Daykin 族上成立。",
+          "title": "四重并集最小度界的三点空穴情形",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
