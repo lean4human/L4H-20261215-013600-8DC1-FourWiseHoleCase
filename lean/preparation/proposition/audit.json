@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For five points the common five-point Brace–Daykin family consists of the empty set and all singleton sets.",
+      "clause": "source-result",
+      "conclusion": "The target gives the scaled upper bound and characterizes exact minimum-degree equality by the five-point construction.",
+      "definitions": "A hole is a subset intersecting each member in at most one point. Brace–Daykin families are defined through this condition.",
+      "dependencies": "For a finite nonempty vertex set, upper and lower point-degree assertions express the minimum and its equality exactly.",
+      "hypotheses": "The source works with covering four-wise union downsets. The upper bound also follows without a preliminary degree lower bound from the product of the three links.",
+      "nonvacuity": "The five-point construction, with any number of additional ambient points, meets the hypotheses and has a three-point hole.",
+      "quantifiers": "All covering four-wise union downsets are tested whenever at least one hole of exactly three points exists.",
+      "scope_and_credit": "Proposition two dot three and its proof on pages two and three give the link-product bound and the equality description.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b382a26b5e8d4a38aba94bd6e2109c845eba43c333e70a2eeb2cd989dbf8b752",
+  "repository": "lean4human/L4H-20261215-013600-8DC1-FourWiseHoleCase",
+  "reviewer_operation": "site-review-xehSxu3hKBPW7gaKF9DXg5jKLK2ptaJ8Wh-mQAVtM4c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 2, Proposition 2.3, pages 2 and 3 against the frozen source and its definitions. The three link sizes give the bound and all three must attain it in the equality case.",
+  "source_digest": "aa6dbc81ccbde72d1e23e5e37921a1f631cbc01e5a97283eaabf91dd0088440b",
+  "target_id": "proposition"
+}
