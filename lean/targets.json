@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5dbf88ceabeabbacba1a6d2b7172ffa86d84d5eb23d2d32bd74aba28dabd87d0",
-      "source": {
-        "revision": "2e20580b46cd1e7e5a4adaaa0ac260d8888bde66",
-        "path": "README.md",
-        "sha256": "aa6dbc81ccbde72d1e23e5e37921a1f631cbc01e5a97283eaabf91dd0088440b",
-        "authors": [
-          "Peter Frankl",
-          "Jian Wang"
-        ],
-        "locator": "Section 2, Proposition 2.3, pages 2 and 3",
-        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
-      },
       "reading": {
         "en": {
           "statement": "A covering four-wise union downset with a three-point hole has minimum degree at most $2^n/32$, with equality exactly for a Brace–Daykin family on five points.",
@@ -36,7 +23,44 @@
           "title": "四重并集最小度界的三点空穴情形",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A hole has at most one member in common with any family set. Equality of the minimum is encoded using both an attaining point and the universal lower bound.",
+        "correspondence": {
+          "conclusion": "A hole has at most one member in common with any family set. Equality of the minimum is encoded using both an attaining point and the universal lower bound.",
+          "correspondence": "A hole has at most one member in common with any family set. Equality of the minimum is encoded using both an attaining point and the universal lower bound.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "A hole has at most one member in common with any family set. Equality of the minimum is encoded using both an attaining point and the universal lower bound.",
+          "reviewer": "site-review-xehSxu3hKBPW7gaKF9DXg5jKLK2ptaJ8Wh-mQAVtM4c",
+          "scope": "Section 2, Proposition 2.3, pages 2 and 3",
+          "source_statement": "A hole has at most one member in common with any family set. Equality of the minimum is encoded using both an attaining point and the universal lower bound."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "03d08c123bfcb44c5a733c1ef68e27e85df0e50be9a1fed2fcefb5ad06f995c5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b382a26b5e8d4a38aba94bd6e2109c845eba43c333e70a2eeb2cd989dbf8b752"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-2e20580b46cd1e7e5a4adaaa0ac260d8888bde66",
+        "reviewer": "site-review-xehSxu3hKBPW7gaKF9DXg5jKLK2ptaJ8Wh-mQAVtM4c",
+        "source_sha256": "aa6dbc81ccbde72d1e23e5e37921a1f631cbc01e5a97283eaabf91dd0088440b",
+        "target_digest": "5dbf88ceabeabbacba1a6d2b7172ffa86d84d5eb23d2d32bd74aba28dabd87d0"
+      },
+      "source": {
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 2, Proposition 2.3, pages 2 and 3",
+        "path": "README.md",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition.",
+        "revision": "2e20580b46cd1e7e5a4adaaa0ac260d8888bde66",
+        "sha256": "aa6dbc81ccbde72d1e23e5e37921a1f631cbc01e5a97283eaabf91dd0088440b"
+      },
+      "state": "ready",
+      "target_digest": "5dbf88ceabeabbacba1a6d2b7172ffa86d84d5eb23d2d32bd74aba28dabd87d0"
     }
   }
 }
